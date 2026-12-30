@@ -1,1 +1,1 @@
-![screenshot](assets/screenshot.jpg)
+![screenshot](screenshot.jpg)
